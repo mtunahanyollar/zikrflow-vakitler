@@ -23,15 +23,6 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python scripts/fetch_vakitler.py
-      - name: Başarısızlıkları issue olarak aç
-        if: failure()
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          failures=$(python -c "import json; print(len(json.load(open('fetch_report.json'))['failed']))")
-          if [ "$failures" -gt 5 ]; then
-            gh issue create --title "Namaz vakitleri çekim hatası" --body "$failures ilçe çekilemedi. fetch_report.json dosyasına bakın."
-          fi
       - name: Değişiklikleri kaydet
         if: success()
         run: |
@@ -43,4 +34,15 @@ jobs:
             # Çekim ~45 dk sürer; bu sırada depoya başka commit gelmiş olabilir.
             git pull --rebase origin main
             git push
+          fi
+      - name: Başarısızlıkları issue olarak aç
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          failures=$(python -c "import json; print(len(json.load(open('fetch_report.json'))['failed']))")
+          title="Namaz vakitleri çekim hatası"
+          open=$(gh issue list --state open --search "\"$title\" in:title" --json number --jq length)
+          if [ "$failures" -gt 5 ] && [ "$open" -eq 0 ]; then
+            gh issue create --title "$title" --body "$failures ilçe çekilemedi (bunlar eski dosyalarını korur). Ayrıntı: fetch_report.json, $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
           fi

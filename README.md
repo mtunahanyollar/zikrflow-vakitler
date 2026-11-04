@@ -1,7 +1,7 @@
 # zikrflow-vakitler
 
 ZikrFlow'un Türkiye'deki ilçe bazlı namaz vakitleri için statik JSON veri deposu.
-Veri, Diyanet İşleri Başkanlığı'nın Namaz Vakitleri sayfasından haftalık otomasyonla (her pazartesi) alınır; Diyanet sayfasının yıllık tablosu bir sonraki takvim yılını verdiğinden aylık tablo (31 gün) kullanılır.
+Veri, Diyanet İşleri Başkanlığı'nın Namaz Vakitleri sayfasından haftalık otomasyonla (her pazartesi) alınır; her ilçe için bugünden başlayan 60 gün yazılır (aylık tablo bugün + 30 günü, yıllık tablo Diyanet'in o an gösterdiği takvim yılını verir; ikisi birleştirilir). Pencere haftalık döngüden uzun olduğundan bir iki başarısız çalışma uygulamaları Diyanet verisiz bırakmaz.
 
 Uygulamalar bir ilçeyi şu URL'den okur:
 

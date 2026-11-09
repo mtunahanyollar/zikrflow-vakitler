@@ -2,58 +2,8 @@
   "ilceId": "9428",
   "il": "Elazığ",
   "ilce": "Ağın",
-  "fetchedAt": "2026-11-04",
+  "fetchedAt": "2026-11-09",
   "gunler": [
-    {
-      "t": "2026-11-04",
-      "h": "24 Cemaziyelevvel 1448",
-      "imsak": "05:25",
-      "gunes": "06:48",
-      "ogle": "12:14",
-      "ikindi": "15:03",
-      "aksam": "17:29",
-      "yatsi": "18:48"
-    },
-    {
-      "t": "2026-11-05",
-      "h": "25 Cemaziyelevvel 1448",
-      "imsak": "05:26",
-      "gunes": "06:49",
-      "ogle": "12:14",
-      "ikindi": "15:02",
-      "aksam": "17:28",
-      "yatsi": "18:47"
-    },
-    {
-      "t": "2026-11-06",
-      "h": "26 Cemaziyelevvel 1448",
-      "imsak": "05:27",
-      "gunes": "06:50",
-      "ogle": "12:14",
-      "ikindi": "15:02",
-      "aksam": "17:27",
-      "yatsi": "18:46"
-    },
-    {
-      "t": "2026-11-07",
-      "h": "27 Cemaziyelevvel 1448",
-      "imsak": "05:28",
-      "gunes": "06:52",
-      "ogle": "12:14",
-      "ikindi": "15:01",
-      "aksam": "17:26",
-      "yatsi": "18:45"
-    },
-    {
-      "t": "2026-11-08",
-      "h": "28 Cemaziyelevvel 1448",
-      "imsak": "05:29",
-      "gunes": "06:53",
-      "ogle": "12:14",
-      "ikindi": "15:00",
-      "aksam": "17:25",
-      "yatsi": "18:44"
-    },
     {
       "t": "2026-11-09",
       "h": "29 Cemaziyelevvel 1448",

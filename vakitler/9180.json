@@ -2,58 +2,8 @@
   "ilceId": "9180",
   "il": "Afyonkarahisar",
   "ilce": "Kızılören",
-  "fetchedAt": "2026-11-04",
+  "fetchedAt": "2026-11-09",
   "gunler": [
-    {
-      "t": "2026-11-04",
-      "h": "24 Cemaziyelevvel 1448",
-      "imsak": "05:59",
-      "gunes": "07:21",
-      "ogle": "12:48",
-      "ikindi": "15:39",
-      "aksam": "18:05",
-      "yatsi": "19:22"
-    },
-    {
-      "t": "2026-11-05",
-      "h": "25 Cemaziyelevvel 1448",
-      "imsak": "06:00",
-      "gunes": "07:22",
-      "ogle": "12:48",
-      "ikindi": "15:38",
-      "aksam": "18:04",
-      "yatsi": "19:21"
-    },
-    {
-      "t": "2026-11-06",
-      "h": "26 Cemaziyelevvel 1448",
-      "imsak": "06:01",
-      "gunes": "07:24",
-      "ogle": "12:48",
-      "ikindi": "15:37",
-      "aksam": "18:03",
-      "yatsi": "19:20"
-    },
-    {
-      "t": "2026-11-07",
-      "h": "27 Cemaziyelevvel 1448",
-      "imsak": "06:01",
-      "gunes": "07:25",
-      "ogle": "12:48",
-      "ikindi": "15:36",
-      "aksam": "18:02",
-      "yatsi": "19:20"
-    },
-    {
-      "t": "2026-11-08",
-      "h": "28 Cemaziyelevvel 1448",
-      "imsak": "06:02",
-      "gunes": "07:26",
-      "ogle": "12:48",
-      "ikindi": "15:36",
-      "aksam": "18:01",
-      "yatsi": "19:19"
-    },
     {
       "t": "2026-11-09",
       "h": "29 Cemaziyelevvel 1448",

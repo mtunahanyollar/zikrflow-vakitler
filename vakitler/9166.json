@@ -2,58 +2,8 @@
   "ilceId": "9166",
   "il": "Adıyaman",
   "ilce": "Tut",
-  "fetchedAt": "2026-11-04",
+  "fetchedAt": "2026-11-09",
   "gunler": [
-    {
-      "t": "2026-11-04",
-      "h": "24 Cemaziyelevvel 1448",
-      "imsak": "05:27",
-      "gunes": "06:49",
-      "ogle": "12:17",
-      "ikindi": "15:09",
-      "aksam": "17:34",
-      "yatsi": "18:51"
-    },
-    {
-      "t": "2026-11-05",
-      "h": "25 Cemaziyelevvel 1448",
-      "imsak": "05:28",
-      "gunes": "06:51",
-      "ogle": "12:17",
-      "ikindi": "15:08",
-      "aksam": "17:33",
-      "yatsi": "18:51"
-    },
-    {
-      "t": "2026-11-06",
-      "h": "26 Cemaziyelevvel 1448",
-      "imsak": "05:29",
-      "gunes": "06:52",
-      "ogle": "12:17",
-      "ikindi": "15:07",
-      "aksam": "17:32",
-      "yatsi": "18:50"
-    },
-    {
-      "t": "2026-11-07",
-      "h": "27 Cemaziyelevvel 1448",
-      "imsak": "05:30",
-      "gunes": "06:53",
-      "ogle": "12:17",
-      "ikindi": "15:06",
-      "aksam": "17:31",
-      "yatsi": "18:49"
-    },
-    {
-      "t": "2026-11-08",
-      "h": "28 Cemaziyelevvel 1448",
-      "imsak": "05:31",
-      "gunes": "06:54",
-      "ogle": "12:17",
-      "ikindi": "15:06",
-      "aksam": "17:30",
-      "yatsi": "18:48"
-    },
     {
       "t": "2026-11-09",
       "h": "29 Cemaziyelevvel 1448",

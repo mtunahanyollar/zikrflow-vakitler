@@ -2,58 +2,8 @@
   "ilceId": "9462",
   "il": "Erzurum",
   "ilce": "Pazaryolu",
-  "fetchedAt": "2026-11-04",
+  "fetchedAt": "2026-11-09",
   "gunler": [
-    {
-      "t": "2026-11-04",
-      "h": "24 Cemaziyelevvel 1448",
-      "imsak": "05:17",
-      "gunes": "06:43",
-      "ogle": "12:05",
-      "ikindi": "14:52",
-      "aksam": "17:18",
-      "yatsi": "18:39"
-    },
-    {
-      "t": "2026-11-05",
-      "h": "25 Cemaziyelevvel 1448",
-      "imsak": "05:18",
-      "gunes": "06:44",
-      "ogle": "12:06",
-      "ikindi": "14:51",
-      "aksam": "17:17",
-      "yatsi": "18:38"
-    },
-    {
-      "t": "2026-11-06",
-      "h": "26 Cemaziyelevvel 1448",
-      "imsak": "05:19",
-      "gunes": "06:45",
-      "ogle": "12:06",
-      "ikindi": "14:50",
-      "aksam": "17:16",
-      "yatsi": "18:37"
-    },
-    {
-      "t": "2026-11-07",
-      "h": "27 Cemaziyelevvel 1448",
-      "imsak": "05:20",
-      "gunes": "06:46",
-      "ogle": "12:06",
-      "ikindi": "14:49",
-      "aksam": "17:15",
-      "yatsi": "18:36"
-    },
-    {
-      "t": "2026-11-08",
-      "h": "28 Cemaziyelevvel 1448",
-      "imsak": "05:21",
-      "gunes": "06:47",
-      "ogle": "12:06",
-      "ikindi": "14:49",
-      "aksam": "17:14",
-      "yatsi": "18:35"
-    },
     {
       "t": "2026-11-09",
       "h": "29 Cemaziyelevvel 1448",

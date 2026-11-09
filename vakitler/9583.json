@@ -2,58 +2,8 @@
   "ilceId": "9583",
   "il": "Karabük",
   "ilce": "Yenice",
-  "fetchedAt": "2026-11-04",
+  "fetchedAt": "2026-11-09",
   "gunler": [
-    {
-      "t": "2026-11-04",
-      "h": "24 Cemaziyelevvel 1448",
-      "imsak": "05:51",
-      "gunes": "07:18",
-      "ogle": "12:39",
-      "ikindi": "15:24",
-      "aksam": "17:51",
-      "yatsi": "19:12"
-    },
-    {
-      "t": "2026-11-05",
-      "h": "25 Cemaziyelevvel 1448",
-      "imsak": "05:52",
-      "gunes": "07:19",
-      "ogle": "12:39",
-      "ikindi": "15:23",
-      "aksam": "17:49",
-      "yatsi": "19:11"
-    },
-    {
-      "t": "2026-11-06",
-      "h": "26 Cemaziyelevvel 1448",
-      "imsak": "05:53",
-      "gunes": "07:20",
-      "ogle": "12:39",
-      "ikindi": "15:22",
-      "aksam": "17:48",
-      "yatsi": "19:10"
-    },
-    {
-      "t": "2026-11-07",
-      "h": "27 Cemaziyelevvel 1448",
-      "imsak": "05:55",
-      "gunes": "07:22",
-      "ogle": "12:39",
-      "ikindi": "15:21",
-      "aksam": "17:47",
-      "yatsi": "19:09"
-    },
-    {
-      "t": "2026-11-08",
-      "h": "28 Cemaziyelevvel 1448",
-      "imsak": "05:56",
-      "gunes": "07:23",
-      "ogle": "12:39",
-      "ikindi": "15:21",
-      "aksam": "17:46",
-      "yatsi": "19:08"
-    },
     {
       "t": "2026-11-09",
       "h": "29 Cemaziyelevvel 1448",

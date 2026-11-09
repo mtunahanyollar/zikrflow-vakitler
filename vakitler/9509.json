@@ -2,58 +2,8 @@
   "ilceId": "9509",
   "il": "Hakkari",
   "ilce": "Yüksekova",
-  "fetchedAt": "2026-11-04",
+  "fetchedAt": "2026-11-09",
   "gunler": [
-    {
-      "t": "2026-11-04",
-      "h": "24 Cemaziyelevvel 1448",
-      "imsak": "05:02",
-      "gunes": "06:24",
-      "ogle": "11:51",
-      "ikindi": "14:44",
-      "aksam": "17:09",
-      "yatsi": "18:26"
-    },
-    {
-      "t": "2026-11-05",
-      "h": "25 Cemaziyelevvel 1448",
-      "imsak": "05:03",
-      "gunes": "06:25",
-      "ogle": "11:51",
-      "ikindi": "14:43",
-      "aksam": "17:08",
-      "yatsi": "18:25"
-    },
-    {
-      "t": "2026-11-06",
-      "h": "26 Cemaziyelevvel 1448",
-      "imsak": "05:04",
-      "gunes": "06:26",
-      "ogle": "11:52",
-      "ikindi": "14:42",
-      "aksam": "17:07",
-      "yatsi": "18:24"
-    },
-    {
-      "t": "2026-11-07",
-      "h": "27 Cemaziyelevvel 1448",
-      "imsak": "05:05",
-      "gunes": "06:27",
-      "ogle": "11:52",
-      "ikindi": "14:41",
-      "aksam": "17:06",
-      "yatsi": "18:24"
-    },
-    {
-      "t": "2026-11-08",
-      "h": "28 Cemaziyelevvel 1448",
-      "imsak": "05:05",
-      "gunes": "06:28",
-      "ogle": "11:52",
-      "ikindi": "14:41",
-      "aksam": "17:05",
-      "yatsi": "18:23"
-    },
     {
       "t": "2026-11-09",
       "h": "29 Cemaziyelevvel 1448",

@@ -2,58 +2,8 @@
   "ilceId": "9882",
   "il": "Tokat",
   "ilce": "Başçiftlik",
-  "fetchedAt": "2026-11-04",
+  "fetchedAt": "2026-11-09",
   "gunler": [
-    {
-      "t": "2026-11-04",
-      "h": "24 Cemaziyelevvel 1448",
-      "imsak": "05:32",
-      "gunes": "06:57",
-      "ogle": "12:20",
-      "ikindi": "15:06",
-      "aksam": "17:32",
-      "yatsi": "18:53"
-    },
-    {
-      "t": "2026-11-05",
-      "h": "25 Cemaziyelevvel 1448",
-      "imsak": "05:33",
-      "gunes": "06:59",
-      "ogle": "12:20",
-      "ikindi": "15:05",
-      "aksam": "17:31",
-      "yatsi": "18:52"
-    },
-    {
-      "t": "2026-11-06",
-      "h": "26 Cemaziyelevvel 1448",
-      "imsak": "05:34",
-      "gunes": "07:00",
-      "ogle": "12:20",
-      "ikindi": "15:04",
-      "aksam": "17:30",
-      "yatsi": "18:51"
-    },
-    {
-      "t": "2026-11-07",
-      "h": "27 Cemaziyelevvel 1448",
-      "imsak": "05:35",
-      "gunes": "07:01",
-      "ogle": "12:20",
-      "ikindi": "15:04",
-      "aksam": "17:29",
-      "yatsi": "18:50"
-    },
-    {
-      "t": "2026-11-08",
-      "h": "28 Cemaziyelevvel 1448",
-      "imsak": "05:36",
-      "gunes": "07:02",
-      "ogle": "12:20",
-      "ikindi": "15:03",
-      "aksam": "17:28",
-      "yatsi": "18:49"
-    },
     {
       "t": "2026-11-09",
       "h": "29 Cemaziyelevvel 1448",

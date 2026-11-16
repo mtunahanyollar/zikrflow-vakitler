@@ -2,78 +2,8 @@
   "ilceId": "9226",
   "il": "Antalya",
   "ilce": "Demre",
-  "fetchedAt": "2026-11-09",
+  "fetchedAt": "2026-11-16",
   "gunler": [
-    {
-      "t": "2026-11-09",
-      "h": "29 Cemaziyelevvel 1448",
-      "imsak": "06:03",
-      "gunes": "07:24",
-      "ogle": "12:49",
-      "ikindi": "15:40",
-      "aksam": "18:04",
-      "yatsi": "19:20"
-    },
-    {
-      "t": "2026-11-10",
-      "h": "1 Cemaziyelahir 1448",
-      "imsak": "06:04",
-      "gunes": "07:25",
-      "ogle": "12:49",
-      "ikindi": "15:39",
-      "aksam": "18:03",
-      "yatsi": "19:19"
-    },
-    {
-      "t": "2026-11-11",
-      "h": "2 Cemaziyelahir 1448",
-      "imsak": "06:04",
-      "gunes": "07:26",
-      "ogle": "12:49",
-      "ikindi": "15:38",
-      "aksam": "18:02",
-      "yatsi": "19:19"
-    },
-    {
-      "t": "2026-11-12",
-      "h": "3 Cemaziyelahir 1448",
-      "imsak": "06:05",
-      "gunes": "07:27",
-      "ogle": "12:49",
-      "ikindi": "15:38",
-      "aksam": "18:02",
-      "yatsi": "19:18"
-    },
-    {
-      "t": "2026-11-13",
-      "h": "4 Cemaziyelahir 1448",
-      "imsak": "06:06",
-      "gunes": "07:28",
-      "ogle": "12:49",
-      "ikindi": "15:37",
-      "aksam": "18:01",
-      "yatsi": "19:17"
-    },
-    {
-      "t": "2026-11-14",
-      "h": "5 Cemaziyelahir 1448",
-      "imsak": "06:07",
-      "gunes": "07:29",
-      "ogle": "12:49",
-      "ikindi": "15:37",
-      "aksam": "18:00",
-      "yatsi": "19:17"
-    },
-    {
-      "t": "2026-11-15",
-      "h": "6 Cemaziyelahir 1448",
-      "imsak": "06:08",
-      "gunes": "07:30",
-      "ogle": "12:50",
-      "ikindi": "15:36",
-      "aksam": "18:00",
-      "yatsi": "19:16"
-    },
     {
       "t": "2026-11-16",
       "h": "7 Cemaziyelahir 1448",

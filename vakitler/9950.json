@@ -2,78 +2,8 @@
   "ilceId": "9950",
   "il": "Zonguldak",
   "ilce": "Alaplı",
-  "fetchedAt": "2026-11-09",
+  "fetchedAt": "2026-11-16",
   "gunler": [
-    {
-      "t": "2026-11-09",
-      "h": "29 Cemaziyelevvel 1448",
-      "imsak": "06:00",
-      "gunes": "07:28",
-      "ogle": "12:43",
-      "ikindi": "15:24",
-      "aksam": "17:49",
-      "yatsi": "19:11"
-    },
-    {
-      "t": "2026-11-10",
-      "h": "1 Cemaziyelahir 1448",
-      "imsak": "06:01",
-      "gunes": "07:29",
-      "ogle": "12:43",
-      "ikindi": "15:23",
-      "aksam": "17:48",
-      "yatsi": "19:10"
-    },
-    {
-      "t": "2026-11-11",
-      "h": "2 Cemaziyelahir 1448",
-      "imsak": "06:02",
-      "gunes": "07:30",
-      "ogle": "12:43",
-      "ikindi": "15:22",
-      "aksam": "17:47",
-      "yatsi": "19:09"
-    },
-    {
-      "t": "2026-11-12",
-      "h": "3 Cemaziyelahir 1448",
-      "imsak": "06:03",
-      "gunes": "07:31",
-      "ogle": "12:44",
-      "ikindi": "15:21",
-      "aksam": "17:46",
-      "yatsi": "19:08"
-    },
-    {
-      "t": "2026-11-13",
-      "h": "4 Cemaziyelahir 1448",
-      "imsak": "06:04",
-      "gunes": "07:33",
-      "ogle": "12:44",
-      "ikindi": "15:20",
-      "aksam": "17:45",
-      "yatsi": "19:08"
-    },
-    {
-      "t": "2026-11-14",
-      "h": "5 Cemaziyelahir 1448",
-      "imsak": "06:05",
-      "gunes": "07:34",
-      "ogle": "12:44",
-      "ikindi": "15:20",
-      "aksam": "17:44",
-      "yatsi": "19:07"
-    },
-    {
-      "t": "2026-11-15",
-      "h": "6 Cemaziyelahir 1448",
-      "imsak": "06:07",
-      "gunes": "07:35",
-      "ogle": "12:44",
-      "ikindi": "15:19",
-      "aksam": "17:43",
-      "yatsi": "19:06"
-    },
     {
       "t": "2026-11-16",
       "h": "7 Cemaziyelahir 1448",

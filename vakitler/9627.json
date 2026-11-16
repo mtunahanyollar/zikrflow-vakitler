@@ -2,78 +2,8 @@
   "ilceId": "9627",
   "il": "Kayseri",
   "ilce": "Yeşilhisar",
-  "fetchedAt": "2026-11-09",
+  "fetchedAt": "2026-11-16",
   "gunler": [
-    {
-      "t": "2026-11-09",
-      "h": "29 Cemaziyelevvel 1448",
-      "imsak": "05:44",
-      "gunes": "07:07",
-      "ogle": "12:28",
-      "ikindi": "15:15",
-      "aksam": "17:40",
-      "yatsi": "18:58"
-    },
-    {
-      "t": "2026-11-10",
-      "h": "1 Cemaziyelahir 1448",
-      "imsak": "05:45",
-      "gunes": "07:08",
-      "ogle": "12:29",
-      "ikindi": "15:14",
-      "aksam": "17:39",
-      "yatsi": "18:57"
-    },
-    {
-      "t": "2026-11-11",
-      "h": "2 Cemaziyelahir 1448",
-      "imsak": "05:46",
-      "gunes": "07:09",
-      "ogle": "12:29",
-      "ikindi": "15:14",
-      "aksam": "17:38",
-      "yatsi": "18:57"
-    },
-    {
-      "t": "2026-11-12",
-      "h": "3 Cemaziyelahir 1448",
-      "imsak": "05:46",
-      "gunes": "07:10",
-      "ogle": "12:29",
-      "ikindi": "15:13",
-      "aksam": "17:37",
-      "yatsi": "18:56"
-    },
-    {
-      "t": "2026-11-13",
-      "h": "4 Cemaziyelahir 1448",
-      "imsak": "05:47",
-      "gunes": "07:12",
-      "ogle": "12:29",
-      "ikindi": "15:12",
-      "aksam": "17:36",
-      "yatsi": "18:55"
-    },
-    {
-      "t": "2026-11-14",
-      "h": "5 Cemaziyelahir 1448",
-      "imsak": "05:48",
-      "gunes": "07:13",
-      "ogle": "12:29",
-      "ikindi": "15:12",
-      "aksam": "17:35",
-      "yatsi": "18:55"
-    },
-    {
-      "t": "2026-11-15",
-      "h": "6 Cemaziyelahir 1448",
-      "imsak": "05:49",
-      "gunes": "07:14",
-      "ogle": "12:29",
-      "ikindi": "15:11",
-      "aksam": "17:35",
-      "yatsi": "18:54"
-    },
     {
       "t": "2026-11-16",
       "h": "7 Cemaziyelahir 1448",

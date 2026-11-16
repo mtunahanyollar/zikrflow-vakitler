@@ -2,78 +2,8 @@
   "ilceId": "9448",
   "il": "Erzurum",
   "ilce": "Aşkale",
-  "fetchedAt": "2026-11-09",
+  "fetchedAt": "2026-11-16",
   "gunler": [
-    {
-      "t": "2026-11-09",
-      "h": "29 Cemaziyelevvel 1448",
-      "imsak": "05:22",
-      "gunes": "06:48",
-      "ogle": "12:06",
-      "ikindi": "14:49",
-      "aksam": "17:14",
-      "yatsi": "18:35"
-    },
-    {
-      "t": "2026-11-10",
-      "h": "1 Cemaziyelahir 1448",
-      "imsak": "05:23",
-      "gunes": "06:49",
-      "ogle": "12:06",
-      "ikindi": "14:48",
-      "aksam": "17:13",
-      "yatsi": "18:34"
-    },
-    {
-      "t": "2026-11-11",
-      "h": "2 Cemaziyelahir 1448",
-      "imsak": "05:24",
-      "gunes": "06:50",
-      "ogle": "12:06",
-      "ikindi": "14:48",
-      "aksam": "17:12",
-      "yatsi": "18:33"
-    },
-    {
-      "t": "2026-11-12",
-      "h": "3 Cemaziyelahir 1448",
-      "imsak": "05:25",
-      "gunes": "06:51",
-      "ogle": "12:06",
-      "ikindi": "14:47",
-      "aksam": "17:11",
-      "yatsi": "18:32"
-    },
-    {
-      "t": "2026-11-13",
-      "h": "4 Cemaziyelahir 1448",
-      "imsak": "05:26",
-      "gunes": "06:52",
-      "ogle": "12:06",
-      "ikindi": "14:46",
-      "aksam": "17:10",
-      "yatsi": "18:31"
-    },
-    {
-      "t": "2026-11-14",
-      "h": "5 Cemaziyelahir 1448",
-      "imsak": "05:27",
-      "gunes": "06:54",
-      "ogle": "12:07",
-      "ikindi": "14:46",
-      "aksam": "17:10",
-      "yatsi": "18:31"
-    },
-    {
-      "t": "2026-11-15",
-      "h": "6 Cemaziyelahir 1448",
-      "imsak": "05:28",
-      "gunes": "06:55",
-      "ogle": "12:07",
-      "ikindi": "14:45",
-      "aksam": "17:09",
-      "yatsi": "18:30"
-    },
     {
       "t": "2026-11-16",
       "h": "7 Cemaziyelahir 1448",

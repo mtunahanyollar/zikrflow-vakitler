@@ -2,78 +2,8 @@
   "ilceId": "9633",
   "il": "Kırıkkale",
   "ilce": "Delice",
-  "fetchedAt": "2026-11-09",
+  "fetchedAt": "2026-11-16",
   "gunler": [
-    {
-      "t": "2026-11-09",
-      "h": "29 Cemaziyelevvel 1448",
-      "imsak": "05:49",
-      "gunes": "07:15",
-      "ogle": "12:33",
-      "ikindi": "15:16",
-      "aksam": "17:41",
-      "yatsi": "19:01"
-    },
-    {
-      "t": "2026-11-10",
-      "h": "1 Cemaziyelahir 1448",
-      "imsak": "05:50",
-      "gunes": "07:16",
-      "ogle": "12:33",
-      "ikindi": "15:15",
-      "aksam": "17:40",
-      "yatsi": "19:00"
-    },
-    {
-      "t": "2026-11-11",
-      "h": "2 Cemaziyelahir 1448",
-      "imsak": "05:51",
-      "gunes": "07:17",
-      "ogle": "12:33",
-      "ikindi": "15:14",
-      "aksam": "17:39",
-      "yatsi": "19:00"
-    },
-    {
-      "t": "2026-11-12",
-      "h": "3 Cemaziyelahir 1448",
-      "imsak": "05:52",
-      "gunes": "07:18",
-      "ogle": "12:33",
-      "ikindi": "15:14",
-      "aksam": "17:38",
-      "yatsi": "18:59"
-    },
-    {
-      "t": "2026-11-13",
-      "h": "4 Cemaziyelahir 1448",
-      "imsak": "05:53",
-      "gunes": "07:19",
-      "ogle": "12:33",
-      "ikindi": "15:13",
-      "aksam": "17:37",
-      "yatsi": "18:58"
-    },
-    {
-      "t": "2026-11-14",
-      "h": "5 Cemaziyelahir 1448",
-      "imsak": "05:54",
-      "gunes": "07:20",
-      "ogle": "12:33",
-      "ikindi": "15:12",
-      "aksam": "17:36",
-      "yatsi": "18:57"
-    },
-    {
-      "t": "2026-11-15",
-      "h": "6 Cemaziyelahir 1448",
-      "imsak": "05:55",
-      "gunes": "07:21",
-      "ogle": "12:33",
-      "ikindi": "15:11",
-      "aksam": "17:35",
-      "yatsi": "18:57"
-    },
     {
       "t": "2026-11-16",
       "h": "7 Cemaziyelahir 1448",

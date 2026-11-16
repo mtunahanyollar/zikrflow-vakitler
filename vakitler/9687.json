@@ -2,78 +2,8 @@
   "ilceId": "9687",
   "il": "Kütahya",
   "ilce": "Gediz",
-  "fetchedAt": "2026-11-09",
+  "fetchedAt": "2026-11-16",
   "gunler": [
-    {
-      "t": "2026-11-09",
-      "h": "29 Cemaziyelevvel 1448",
-      "imsak": "06:07",
-      "gunes": "07:31",
-      "ogle": "12:51",
-      "ikindi": "15:36",
-      "aksam": "18:01",
-      "yatsi": "19:20"
-    },
-    {
-      "t": "2026-11-10",
-      "h": "1 Cemaziyelahir 1448",
-      "imsak": "06:08",
-      "gunes": "07:32",
-      "ogle": "12:51",
-      "ikindi": "15:36",
-      "aksam": "18:00",
-      "yatsi": "19:20"
-    },
-    {
-      "t": "2026-11-11",
-      "h": "2 Cemaziyelahir 1448",
-      "imsak": "06:09",
-      "gunes": "07:33",
-      "ogle": "12:51",
-      "ikindi": "15:35",
-      "aksam": "17:59",
-      "yatsi": "19:19"
-    },
-    {
-      "t": "2026-11-12",
-      "h": "3 Cemaziyelahir 1448",
-      "imsak": "06:10",
-      "gunes": "07:35",
-      "ogle": "12:52",
-      "ikindi": "15:34",
-      "aksam": "17:59",
-      "yatsi": "19:18"
-    },
-    {
-      "t": "2026-11-13",
-      "h": "4 Cemaziyelahir 1448",
-      "imsak": "06:11",
-      "gunes": "07:36",
-      "ogle": "12:52",
-      "ikindi": "15:34",
-      "aksam": "17:58",
-      "yatsi": "19:17"
-    },
-    {
-      "t": "2026-11-14",
-      "h": "5 Cemaziyelahir 1448",
-      "imsak": "06:12",
-      "gunes": "07:37",
-      "ogle": "12:52",
-      "ikindi": "15:33",
-      "aksam": "17:57",
-      "yatsi": "19:17"
-    },
-    {
-      "t": "2026-11-15",
-      "h": "6 Cemaziyelahir 1448",
-      "imsak": "06:13",
-      "gunes": "07:38",
-      "ogle": "12:52",
-      "ikindi": "15:32",
-      "aksam": "17:56",
-      "yatsi": "19:16"
-    },
     {
       "t": "2026-11-16",
       "h": "7 Cemaziyelahir 1448",

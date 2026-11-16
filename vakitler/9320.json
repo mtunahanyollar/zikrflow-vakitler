@@ -2,78 +2,8 @@
   "ilceId": "9320",
   "il": "Bolu",
   "ilce": "Mengen",
-  "fetchedAt": "2026-11-09",
+  "fetchedAt": "2026-11-16",
   "gunler": [
-    {
-      "t": "2026-11-09",
-      "h": "29 Cemaziyelevvel 1448",
-      "imsak": "05:57",
-      "gunes": "07:24",
-      "ogle": "12:40",
-      "ikindi": "15:21",
-      "aksam": "17:47",
-      "yatsi": "19:08"
-    },
-    {
-      "t": "2026-11-10",
-      "h": "1 Cemaziyelahir 1448",
-      "imsak": "05:58",
-      "gunes": "07:26",
-      "ogle": "12:41",
-      "ikindi": "15:21",
-      "aksam": "17:46",
-      "yatsi": "19:07"
-    },
-    {
-      "t": "2026-11-11",
-      "h": "2 Cemaziyelahir 1448",
-      "imsak": "05:59",
-      "gunes": "07:27",
-      "ogle": "12:41",
-      "ikindi": "15:20",
-      "aksam": "17:45",
-      "yatsi": "19:07"
-    },
-    {
-      "t": "2026-11-12",
-      "h": "3 Cemaziyelahir 1448",
-      "imsak": "06:00",
-      "gunes": "07:28",
-      "ogle": "12:41",
-      "ikindi": "15:19",
-      "aksam": "17:44",
-      "yatsi": "19:06"
-    },
-    {
-      "t": "2026-11-13",
-      "h": "4 Cemaziyelahir 1448",
-      "imsak": "06:02",
-      "gunes": "07:29",
-      "ogle": "12:41",
-      "ikindi": "15:18",
-      "aksam": "17:43",
-      "yatsi": "19:05"
-    },
-    {
-      "t": "2026-11-14",
-      "h": "5 Cemaziyelahir 1448",
-      "imsak": "06:03",
-      "gunes": "07:30",
-      "ogle": "12:41",
-      "ikindi": "15:18",
-      "aksam": "17:42",
-      "yatsi": "19:04"
-    },
-    {
-      "t": "2026-11-15",
-      "h": "6 Cemaziyelahir 1448",
-      "imsak": "06:04",
-      "gunes": "07:32",
-      "ogle": "12:41",
-      "ikindi": "15:17",
-      "aksam": "17:41",
-      "yatsi": "19:04"
-    },
     {
       "t": "2026-11-16",
       "h": "7 Cemaziyelahir 1448",

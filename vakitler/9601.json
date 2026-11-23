@@ -2,78 +2,8 @@
   "ilceId": "9601",
   "il": "Kastamonu",
   "ilce": "Bozkurt",
-  "fetchedAt": "2026-11-16",
+  "fetchedAt": "2026-11-23",
   "gunler": [
-    {
-      "t": "2026-11-16",
-      "h": "7 Cemaziyelahir 1448",
-      "imsak": "05:58",
-      "gunes": "07:28",
-      "ogle": "12:34",
-      "ikindi": "15:06",
-      "aksam": "17:30",
-      "yatsi": "18:54"
-    },
-    {
-      "t": "2026-11-17",
-      "h": "8 Cemaziyelahir 1448",
-      "imsak": "05:59",
-      "gunes": "07:29",
-      "ogle": "12:34",
-      "ikindi": "15:05",
-      "aksam": "17:29",
-      "yatsi": "18:54"
-    },
-    {
-      "t": "2026-11-18",
-      "h": "9 Cemaziyelahir 1448",
-      "imsak": "06:00",
-      "gunes": "07:30",
-      "ogle": "12:34",
-      "ikindi": "15:05",
-      "aksam": "17:28",
-      "yatsi": "18:53"
-    },
-    {
-      "t": "2026-11-19",
-      "h": "10 Cemaziyelahir 1448",
-      "imsak": "06:01",
-      "gunes": "07:31",
-      "ogle": "12:34",
-      "ikindi": "15:04",
-      "aksam": "17:27",
-      "yatsi": "18:52"
-    },
-    {
-      "t": "2026-11-20",
-      "h": "11 Cemaziyelahir 1448",
-      "imsak": "06:02",
-      "gunes": "07:32",
-      "ogle": "12:34",
-      "ikindi": "15:03",
-      "aksam": "17:27",
-      "yatsi": "18:52"
-    },
-    {
-      "t": "2026-11-21",
-      "h": "12 Cemaziyelahir 1448",
-      "imsak": "06:03",
-      "gunes": "07:34",
-      "ogle": "12:35",
-      "ikindi": "15:03",
-      "aksam": "17:26",
-      "yatsi": "18:51"
-    },
-    {
-      "t": "2026-11-22",
-      "h": "13 Cemaziyelahir 1448",
-      "imsak": "06:04",
-      "gunes": "07:35",
-      "ogle": "12:35",
-      "ikindi": "15:02",
-      "aksam": "17:25",
-      "yatsi": "18:51"
-    },
     {
       "t": "2026-11-23",
       "h": "14 Cemaziyelahir 1448",

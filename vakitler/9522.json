@@ -2,78 +2,8 @@
   "ilceId": "9522",
   "il": "Iğdır",
   "ilce": "Iğdır",
-  "fetchedAt": "2026-11-16",
+  "fetchedAt": "2026-11-23",
   "gunler": [
-    {
-      "t": "2026-11-16",
-      "h": "7 Cemaziyelahir 1448",
-      "imsak": "05:16",
-      "gunes": "06:42",
-      "ogle": "11:54",
-      "ikindi": "14:31",
-      "aksam": "16:55",
-      "yatsi": "18:16"
-    },
-    {
-      "t": "2026-11-17",
-      "h": "8 Cemaziyelahir 1448",
-      "imsak": "05:17",
-      "gunes": "06:44",
-      "ogle": "11:54",
-      "ikindi": "14:30",
-      "aksam": "16:54",
-      "yatsi": "18:15"
-    },
-    {
-      "t": "2026-11-18",
-      "h": "9 Cemaziyelahir 1448",
-      "imsak": "05:18",
-      "gunes": "06:45",
-      "ogle": "11:54",
-      "ikindi": "14:30",
-      "aksam": "16:53",
-      "yatsi": "18:15"
-    },
-    {
-      "t": "2026-11-19",
-      "h": "10 Cemaziyelahir 1448",
-      "imsak": "05:19",
-      "gunes": "06:46",
-      "ogle": "11:54",
-      "ikindi": "14:29",
-      "aksam": "16:52",
-      "yatsi": "18:14"
-    },
-    {
-      "t": "2026-11-20",
-      "h": "11 Cemaziyelahir 1448",
-      "imsak": "05:20",
-      "gunes": "06:47",
-      "ogle": "11:54",
-      "ikindi": "14:29",
-      "aksam": "16:52",
-      "yatsi": "18:14"
-    },
-    {
-      "t": "2026-11-21",
-      "h": "12 Cemaziyelahir 1448",
-      "imsak": "05:21",
-      "gunes": "06:48",
-      "ogle": "11:55",
-      "ikindi": "14:28",
-      "aksam": "16:51",
-      "yatsi": "18:13"
-    },
-    {
-      "t": "2026-11-22",
-      "h": "13 Cemaziyelahir 1448",
-      "imsak": "05:22",
-      "gunes": "06:49",
-      "ogle": "11:55",
-      "ikindi": "14:28",
-      "aksam": "16:50",
-      "yatsi": "18:13"
-    },
     {
       "t": "2026-11-23",
       "h": "14 Cemaziyelahir 1448",

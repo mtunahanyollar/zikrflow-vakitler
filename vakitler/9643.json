@@ -2,78 +2,8 @@
   "ilceId": "9643",
   "il": "Kırşehir",
   "ilce": "Akpınar",
-  "fetchedAt": "2026-11-16",
+  "fetchedAt": "2026-11-23",
   "gunler": [
-    {
-      "t": "2026-11-16",
-      "h": "7 Cemaziyelahir 1448",
-      "imsak": "05:56",
-      "gunes": "07:22",
-      "ogle": "12:34",
-      "ikindi": "15:12",
-      "aksam": "17:36",
-      "yatsi": "18:57"
-    },
-    {
-      "t": "2026-11-17",
-      "h": "8 Cemaziyelahir 1448",
-      "imsak": "05:57",
-      "gunes": "07:23",
-      "ogle": "12:34",
-      "ikindi": "15:12",
-      "aksam": "17:35",
-      "yatsi": "18:56"
-    },
-    {
-      "t": "2026-11-18",
-      "h": "9 Cemaziyelahir 1448",
-      "imsak": "05:58",
-      "gunes": "07:24",
-      "ogle": "12:34",
-      "ikindi": "15:11",
-      "aksam": "17:34",
-      "yatsi": "18:56"
-    },
-    {
-      "t": "2026-11-19",
-      "h": "10 Cemaziyelahir 1448",
-      "imsak": "05:59",
-      "gunes": "07:25",
-      "ogle": "12:34",
-      "ikindi": "15:11",
-      "aksam": "17:34",
-      "yatsi": "18:55"
-    },
-    {
-      "t": "2026-11-20",
-      "h": "11 Cemaziyelahir 1448",
-      "imsak": "05:59",
-      "gunes": "07:26",
-      "ogle": "12:35",
-      "ikindi": "15:10",
-      "aksam": "17:33",
-      "yatsi": "18:55"
-    },
-    {
-      "t": "2026-11-21",
-      "h": "12 Cemaziyelahir 1448",
-      "imsak": "06:00",
-      "gunes": "07:27",
-      "ogle": "12:35",
-      "ikindi": "15:10",
-      "aksam": "17:33",
-      "yatsi": "18:54"
-    },
-    {
-      "t": "2026-11-22",
-      "h": "13 Cemaziyelahir 1448",
-      "imsak": "06:01",
-      "gunes": "07:28",
-      "ogle": "12:35",
-      "ikindi": "15:09",
-      "aksam": "17:32",
-      "yatsi": "18:54"
-    },
     {
       "t": "2026-11-23",
       "h": "14 Cemaziyelahir 1448",

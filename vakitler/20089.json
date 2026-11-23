@@ -2,78 +2,8 @@
   "ilceId": "20089",
   "il": "Hatay",
   "ilce": "Hatay",
-  "fetchedAt": "2026-11-16",
+  "fetchedAt": "2026-11-23",
   "gunler": [
-    {
-      "t": "2026-11-16",
-      "h": "7 Cemaziyelahir 1448",
-      "imsak": "05:44",
-      "gunes": "07:06",
-      "ogle": "12:25",
-      "ikindi": "15:11",
-      "aksam": "17:34",
-      "yatsi": "18:51"
-    },
-    {
-      "t": "2026-11-17",
-      "h": "8 Cemaziyelahir 1448",
-      "imsak": "05:45",
-      "gunes": "07:07",
-      "ogle": "12:25",
-      "ikindi": "15:10",
-      "aksam": "17:34",
-      "yatsi": "18:51"
-    },
-    {
-      "t": "2026-11-18",
-      "h": "9 Cemaziyelahir 1448",
-      "imsak": "05:46",
-      "gunes": "07:08",
-      "ogle": "12:25",
-      "ikindi": "15:10",
-      "aksam": "17:33",
-      "yatsi": "18:50"
-    },
-    {
-      "t": "2026-11-19",
-      "h": "10 Cemaziyelahir 1448",
-      "imsak": "05:47",
-      "gunes": "07:09",
-      "ogle": "12:26",
-      "ikindi": "15:09",
-      "aksam": "17:32",
-      "yatsi": "18:50"
-    },
-    {
-      "t": "2026-11-20",
-      "h": "11 Cemaziyelahir 1448",
-      "imsak": "05:47",
-      "gunes": "07:10",
-      "ogle": "12:26",
-      "ikindi": "15:09",
-      "aksam": "17:32",
-      "yatsi": "18:49"
-    },
-    {
-      "t": "2026-11-21",
-      "h": "12 Cemaziyelahir 1448",
-      "imsak": "05:48",
-      "gunes": "07:11",
-      "ogle": "12:26",
-      "ikindi": "15:09",
-      "aksam": "17:31",
-      "yatsi": "18:49"
-    },
-    {
-      "t": "2026-11-22",
-      "h": "13 Cemaziyelahir 1448",
-      "imsak": "05:49",
-      "gunes": "07:12",
-      "ogle": "12:26",
-      "ikindi": "15:08",
-      "aksam": "17:31",
-      "yatsi": "18:49"
-    },
     {
       "t": "2026-11-23",
       "h": "14 Cemaziyelahir 1448",

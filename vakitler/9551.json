@@ -2,78 +2,8 @@
   "ilceId": "9551",
   "il": "İstanbul",
   "ilce": "Tuzla",
-  "fetchedAt": "2026-11-16",
+  "fetchedAt": "2026-11-23",
   "gunler": [
-    {
-      "t": "2026-11-16",
-      "h": "7 Cemaziyelahir 1448",
-      "imsak": "06:16",
-      "gunes": "07:44",
-      "ogle": "12:52",
-      "ikindi": "15:28",
-      "aksam": "17:51",
-      "yatsi": "19:14"
-    },
-    {
-      "t": "2026-11-17",
-      "h": "8 Cemaziyelahir 1448",
-      "imsak": "06:17",
-      "gunes": "07:45",
-      "ogle": "12:53",
-      "ikindi": "15:27",
-      "aksam": "17:51",
-      "yatsi": "19:13"
-    },
-    {
-      "t": "2026-11-18",
-      "h": "9 Cemaziyelahir 1448",
-      "imsak": "06:18",
-      "gunes": "07:46",
-      "ogle": "12:53",
-      "ikindi": "15:26",
-      "aksam": "17:50",
-      "yatsi": "19:13"
-    },
-    {
-      "t": "2026-11-19",
-      "h": "10 Cemaziyelahir 1448",
-      "imsak": "06:19",
-      "gunes": "07:47",
-      "ogle": "12:53",
-      "ikindi": "15:26",
-      "aksam": "17:49",
-      "yatsi": "19:12"
-    },
-    {
-      "t": "2026-11-20",
-      "h": "11 Cemaziyelahir 1448",
-      "imsak": "06:20",
-      "gunes": "07:48",
-      "ogle": "12:53",
-      "ikindi": "15:25",
-      "aksam": "17:48",
-      "yatsi": "19:12"
-    },
-    {
-      "t": "2026-11-21",
-      "h": "12 Cemaziyelahir 1448",
-      "imsak": "06:20",
-      "gunes": "07:49",
-      "ogle": "12:54",
-      "ikindi": "15:25",
-      "aksam": "17:48",
-      "yatsi": "19:11"
-    },
-    {
-      "t": "2026-11-22",
-      "h": "13 Cemaziyelahir 1448",
-      "imsak": "06:21",
-      "gunes": "07:51",
-      "ogle": "12:54",
-      "ikindi": "15:24",
-      "aksam": "17:47",
-      "yatsi": "19:11"
-    },
     {
       "t": "2026-11-23",
       "h": "14 Cemaziyelahir 1448",

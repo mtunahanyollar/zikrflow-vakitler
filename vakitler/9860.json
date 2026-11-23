@@ -2,78 +2,8 @@
   "ilceId": "9860",
   "il": "Sivas",
   "ilce": "Gemerek",
-  "fetchedAt": "2026-11-16",
+  "fetchedAt": "2026-11-23",
   "gunler": [
-    {
-      "t": "2026-11-16",
-      "h": "7 Cemaziyelahir 1448",
-      "imsak": "05:47",
-      "gunes": "07:13",
-      "ogle": "12:25",
-      "ikindi": "15:05",
-      "aksam": "17:28",
-      "yatsi": "18:49"
-    },
-    {
-      "t": "2026-11-17",
-      "h": "8 Cemaziyelahir 1448",
-      "imsak": "05:48",
-      "gunes": "07:14",
-      "ogle": "12:26",
-      "ikindi": "15:04",
-      "aksam": "17:27",
-      "yatsi": "18:48"
-    },
-    {
-      "t": "2026-11-18",
-      "h": "9 Cemaziyelahir 1448",
-      "imsak": "05:49",
-      "gunes": "07:15",
-      "ogle": "12:26",
-      "ikindi": "15:03",
-      "aksam": "17:27",
-      "yatsi": "18:47"
-    },
-    {
-      "t": "2026-11-19",
-      "h": "10 Cemaziyelahir 1448",
-      "imsak": "05:50",
-      "gunes": "07:16",
-      "ogle": "12:26",
-      "ikindi": "15:03",
-      "aksam": "17:26",
-      "yatsi": "18:47"
-    },
-    {
-      "t": "2026-11-20",
-      "h": "11 Cemaziyelahir 1448",
-      "imsak": "05:51",
-      "gunes": "07:17",
-      "ogle": "12:26",
-      "ikindi": "15:02",
-      "aksam": "17:25",
-      "yatsi": "18:46"
-    },
-    {
-      "t": "2026-11-21",
-      "h": "12 Cemaziyelahir 1448",
-      "imsak": "05:52",
-      "gunes": "07:18",
-      "ogle": "12:26",
-      "ikindi": "15:02",
-      "aksam": "17:25",
-      "yatsi": "18:46"
-    },
-    {
-      "t": "2026-11-22",
-      "h": "13 Cemaziyelahir 1448",
-      "imsak": "05:53",
-      "gunes": "07:19",
-      "ogle": "12:27",
-      "ikindi": "15:02",
-      "aksam": "17:24",
-      "yatsi": "18:46"
-    },
     {
       "t": "2026-11-23",
       "h": "14 Cemaziyelahir 1448",

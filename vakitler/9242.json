@@ -2,78 +2,8 @@
   "ilceId": "9242",
   "il": "Ardahan",
   "ilce": "Hanak",
-  "fetchedAt": "2026-11-23",
+  "fetchedAt": "2026-11-30",
   "gunler": [
-    {
-      "t": "2026-11-23",
-      "h": "14 Cemaziyelahir 1448",
-      "imsak": "05:29",
-      "gunes": "06:59",
-      "ogle": "12:00",
-      "ikindi": "14:29",
-      "aksam": "16:51",
-      "yatsi": "18:16"
-    },
-    {
-      "t": "2026-11-24",
-      "h": "15 Cemaziyelahir 1448",
-      "imsak": "05:30",
-      "gunes": "07:00",
-      "ogle": "12:00",
-      "ikindi": "14:28",
-      "aksam": "16:51",
-      "yatsi": "18:15"
-    },
-    {
-      "t": "2026-11-25",
-      "h": "16 Cemaziyelahir 1448",
-      "imsak": "05:31",
-      "gunes": "07:01",
-      "ogle": "12:00",
-      "ikindi": "14:28",
-      "aksam": "16:50",
-      "yatsi": "18:15"
-    },
-    {
-      "t": "2026-11-26",
-      "h": "17 Cemaziyelahir 1448",
-      "imsak": "05:32",
-      "gunes": "07:02",
-      "ogle": "12:01",
-      "ikindi": "14:27",
-      "aksam": "16:50",
-      "yatsi": "18:14"
-    },
-    {
-      "t": "2026-11-27",
-      "h": "18 Cemaziyelahir 1448",
-      "imsak": "05:33",
-      "gunes": "07:03",
-      "ogle": "12:01",
-      "ikindi": "14:27",
-      "aksam": "16:49",
-      "yatsi": "18:14"
-    },
-    {
-      "t": "2026-11-28",
-      "h": "19 Cemaziyelahir 1448",
-      "imsak": "05:34",
-      "gunes": "07:04",
-      "ogle": "12:01",
-      "ikindi": "14:27",
-      "aksam": "16:49",
-      "yatsi": "18:14"
-    },
-    {
-      "t": "2026-11-29",
-      "h": "20 Cemaziyelahir 1448",
-      "imsak": "05:34",
-      "gunes": "07:05",
-      "ogle": "12:02",
-      "ikindi": "14:26",
-      "aksam": "16:48",
-      "yatsi": "18:14"
-    },
     {
       "t": "2026-11-30",
       "h": "21 Cemaziyelahir 1448",

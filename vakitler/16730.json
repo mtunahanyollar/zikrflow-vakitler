@@ -2,78 +2,8 @@
   "ilceId": "16730",
   "il": "Hatay",
   "ilce": "Yayladağı",
-  "fetchedAt": "2026-11-23",
+  "fetchedAt": "2026-11-30",
   "gunler": [
-    {
-      "t": "2026-11-23",
-      "h": "14 Cemaziyelahir 1448",
-      "imsak": "05:50",
-      "gunes": "07:13",
-      "ogle": "12:27",
-      "ikindi": "15:09",
-      "aksam": "17:31",
-      "yatsi": "18:49"
-    },
-    {
-      "t": "2026-11-24",
-      "h": "15 Cemaziyelahir 1448",
-      "imsak": "05:51",
-      "gunes": "07:14",
-      "ogle": "12:27",
-      "ikindi": "15:09",
-      "aksam": "17:31",
-      "yatsi": "18:49"
-    },
-    {
-      "t": "2026-11-25",
-      "h": "16 Cemaziyelahir 1448",
-      "imsak": "05:52",
-      "gunes": "07:15",
-      "ogle": "12:28",
-      "ikindi": "15:08",
-      "aksam": "17:31",
-      "yatsi": "18:48"
-    },
-    {
-      "t": "2026-11-26",
-      "h": "17 Cemaziyelahir 1448",
-      "imsak": "05:53",
-      "gunes": "07:16",
-      "ogle": "12:28",
-      "ikindi": "15:08",
-      "aksam": "17:30",
-      "yatsi": "18:48"
-    },
-    {
-      "t": "2026-11-27",
-      "h": "18 Cemaziyelahir 1448",
-      "imsak": "05:53",
-      "gunes": "07:16",
-      "ogle": "12:28",
-      "ikindi": "15:08",
-      "aksam": "17:30",
-      "yatsi": "18:48"
-    },
-    {
-      "t": "2026-11-28",
-      "h": "19 Cemaziyelahir 1448",
-      "imsak": "05:54",
-      "gunes": "07:17",
-      "ogle": "12:29",
-      "ikindi": "15:08",
-      "aksam": "17:30",
-      "yatsi": "18:48"
-    },
-    {
-      "t": "2026-11-29",
-      "h": "20 Cemaziyelahir 1448",
-      "imsak": "05:55",
-      "gunes": "07:18",
-      "ogle": "12:29",
-      "ikindi": "15:08",
-      "aksam": "17:29",
-      "yatsi": "18:48"
-    },
     {
       "t": "2026-11-30",
       "h": "21 Cemaziyelahir 1448",

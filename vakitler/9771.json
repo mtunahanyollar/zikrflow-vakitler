@@ -2,78 +2,8 @@
   "ilceId": "9771",
   "il": "Ordu",
   "ilce": "Çatalpınar",
-  "fetchedAt": "2026-11-23",
+  "fetchedAt": "2026-11-30",
   "gunler": [
-    {
-      "t": "2026-11-23",
-      "h": "14 Cemaziyelahir 1448",
-      "imsak": "05:50",
-      "gunes": "07:19",
-      "ogle": "12:21",
-      "ikindi": "14:51",
-      "aksam": "17:14",
-      "yatsi": "18:38"
-    },
-    {
-      "t": "2026-11-24",
-      "h": "15 Cemaziyelahir 1448",
-      "imsak": "05:51",
-      "gunes": "07:20",
-      "ogle": "12:22",
-      "ikindi": "14:51",
-      "aksam": "17:13",
-      "yatsi": "18:37"
-    },
-    {
-      "t": "2026-11-25",
-      "h": "16 Cemaziyelahir 1448",
-      "imsak": "05:52",
-      "gunes": "07:21",
-      "ogle": "12:22",
-      "ikindi": "14:50",
-      "aksam": "17:13",
-      "yatsi": "18:37"
-    },
-    {
-      "t": "2026-11-26",
-      "h": "17 Cemaziyelahir 1448",
-      "imsak": "05:53",
-      "gunes": "07:23",
-      "ogle": "12:22",
-      "ikindi": "14:50",
-      "aksam": "17:12",
-      "yatsi": "18:37"
-    },
-    {
-      "t": "2026-11-27",
-      "h": "18 Cemaziyelahir 1448",
-      "imsak": "05:54",
-      "gunes": "07:24",
-      "ogle": "12:23",
-      "ikindi": "14:50",
-      "aksam": "17:12",
-      "yatsi": "18:36"
-    },
-    {
-      "t": "2026-11-28",
-      "h": "19 Cemaziyelahir 1448",
-      "imsak": "05:55",
-      "gunes": "07:25",
-      "ogle": "12:23",
-      "ikindi": "14:49",
-      "aksam": "17:11",
-      "yatsi": "18:36"
-    },
-    {
-      "t": "2026-11-29",
-      "h": "20 Cemaziyelahir 1448",
-      "imsak": "05:56",
-      "gunes": "07:26",
-      "ogle": "12:23",
-      "ikindi": "14:49",
-      "aksam": "17:11",
-      "yatsi": "18:36"
-    },
     {
       "t": "2026-11-30",
       "h": "21 Cemaziyelahir 1448",

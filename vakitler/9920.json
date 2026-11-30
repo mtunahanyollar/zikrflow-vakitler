@@ -2,78 +2,8 @@
   "ilceId": "9920",
   "il": "Van",
   "ilce": "Bahçesaray",
-  "fetchedAt": "2026-11-23",
+  "fetchedAt": "2026-11-30",
   "gunler": [
-    {
-      "t": "2026-11-23",
-      "h": "14 Cemaziyelahir 1448",
-      "imsak": "05:26",
-      "gunes": "06:51",
-      "ogle": "12:00",
-      "ikindi": "14:37",
-      "aksam": "16:59",
-      "yatsi": "18:19"
-    },
-    {
-      "t": "2026-11-24",
-      "h": "15 Cemaziyelahir 1448",
-      "imsak": "05:26",
-      "gunes": "06:52",
-      "ogle": "12:00",
-      "ikindi": "14:36",
-      "aksam": "16:59",
-      "yatsi": "18:19"
-    },
-    {
-      "t": "2026-11-25",
-      "h": "16 Cemaziyelahir 1448",
-      "imsak": "05:27",
-      "gunes": "06:53",
-      "ogle": "12:01",
-      "ikindi": "14:36",
-      "aksam": "16:58",
-      "yatsi": "18:19"
-    },
-    {
-      "t": "2026-11-26",
-      "h": "17 Cemaziyelahir 1448",
-      "imsak": "05:28",
-      "gunes": "06:54",
-      "ogle": "12:01",
-      "ikindi": "14:36",
-      "aksam": "16:58",
-      "yatsi": "18:18"
-    },
-    {
-      "t": "2026-11-27",
-      "h": "18 Cemaziyelahir 1448",
-      "imsak": "05:29",
-      "gunes": "06:55",
-      "ogle": "12:01",
-      "ikindi": "14:36",
-      "aksam": "16:58",
-      "yatsi": "18:18"
-    },
-    {
-      "t": "2026-11-28",
-      "h": "19 Cemaziyelahir 1448",
-      "imsak": "05:30",
-      "gunes": "06:56",
-      "ogle": "12:02",
-      "ikindi": "14:35",
-      "aksam": "16:57",
-      "yatsi": "18:18"
-    },
-    {
-      "t": "2026-11-29",
-      "h": "20 Cemaziyelahir 1448",
-      "imsak": "05:31",
-      "gunes": "06:57",
-      "ogle": "12:02",
-      "ikindi": "14:35",
-      "aksam": "16:57",
-      "yatsi": "18:18"
-    },
     {
       "t": "2026-11-30",
       "h": "21 Cemaziyelahir 1448",
